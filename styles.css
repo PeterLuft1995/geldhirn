@@ -1767,3 +1767,6 @@ html,body{overflow-x:clip}h1{overflow-wrap:break-word}.fr-w{max-width:100%}@medi
 .trust-bar{background:var(--color-navy-dark);border-top:0}.topic-card-icon{background:var(--color-gold)!important}
 .ad-slot{background:#fffaf4}
 @media(min-width:960px){.hero-grid{padding-bottom:0}.hero h1{font-size:3.7rem}}
+/* Fuß: lesbar auf dunklem Grund */
+.site-footer p,.site-footer .footer-disclaimer{color:rgba(241,246,252,.85)}.site-footer .footer-copy{color:rgba(241,246,252,.72)}.site-footer .footer-copy a{color:#fff}.site-footer .footer-links ul{align-items:center}.site-footer .link-button{padding:4px 0;line-height:1.5}
+.quiz-back-btn[hidden]{display:none!important}

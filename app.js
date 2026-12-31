@@ -3840,7 +3840,7 @@
       const statusSpan = document.createElement("span");
       statusSpan.className = "calc-status " + (calc.status === "live" ? "status-live" : "status-soon");
       statusSpan.textContent = calc.status === "live" ? "Verfügbar" : "In Vorbereitung";
-      card.appendChild(statusSpan);
+      if (calc.status !== "live") card.appendChild(statusSpan);
 
       const btn = document.createElement(calc.status === "live" ? "a" : "button");
       btn.className = "btn btn-outline";
@@ -5007,10 +5007,10 @@
       text.className = "stammdaten-progress-text" + (isMilestone ? " milestone" : "");
       if (isMilestone) {
         const label = result.knownCount < result.totalFields ? "jetzt Gesamtbild ansehen →" : "vollständiges Gesamtbild ansehen →";
-        text.innerHTML = "🎉 Schon " + result.knownCount + " von " + result.totalFields + " Werten erfasst – <a href=\"gesamtplan.html\">" + label + "</a>";
+        text.innerHTML = "🎉 Schon " + result.knownCount + " von " + result.totalFields + " Werten erfasst – <a href=\"" + computeGesamtplanHref() + "\">" + label + "</a>";
       } else {
         const label = "jetzt vervollständigen →";
-        text.innerHTML = result.knownCount + " von " + result.totalFields + " Werten für Ihr Gesamtbild erfasst – <a href=\"gesamtplan.html\">" + label + "</a>";
+        text.innerHTML = result.knownCount + " von " + result.totalFields + " Werten für Ihr Gesamtbild erfasst – <a href=\"" + computeGesamtplanHref() + "\">" + label + "</a>";
       }
 
       wrap.appendChild(bar);
